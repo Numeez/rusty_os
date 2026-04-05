@@ -1,1 +1,41 @@
 /target
+# Cargo lock (keep for binaries, ignore for libraries)
+# Cargo.lock  # Uncomment this line if your project is a library
+ 
+# Environment variables
+.env
+.env.*
+ 
+# IDE & Editor files
+.vscode/
+.idea/
+*.iml
+*.suo
+*.user
+*.swp
+*.swo
+*~
+ 
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+ 
+# Debug artifacts
+*.pdb
+ 
+# Benchmark results
+/criterion/
+ 
+# Coverage reports
+/coverage/
+lcov.info
+*.profraw
+*.profdata
+ 
+# Documentation build output
+/doc/
+ 
+# Logs
+*.log
+ 
